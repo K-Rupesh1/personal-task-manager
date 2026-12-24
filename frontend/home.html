@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+
+    <style>
+        #title-heading {
+            display: flex;
+            justify-content: center;
+        }
+
+        .title-text{
+            width: 600px;
+            text-align: center;
+            font-size: 60px;
+            font-weight: bold;
+        }
+
+        .btn {
+            background-color: #328936;
+            padding: 15px;
+            border-radius: 7px;
+            border: none;
+            color: white;
+            font-weight: bold;
+            font-size: 20px;
+            cursor: pointer;
+        }
+
+    </style>
+
+  </head>
+  <body>
+    <div id="title-heading">
+        <div class="title-text">Welcome to Persoanl Task Manager</div>
+    </div>
+     <br><br><br>
+    <h2 style="text-align: center;">Hello User, you task is <span id="title-show">{{title}}</span></h2>
+
+     <div style="text-align: right; margin-right: 200px">
+        <button class="btn" id="addTaskButton" onClick="addTask()">Add Task</button>
+     </div>
+
+    <div>
+      <h2>Task List</h2>
+      <table>
+        <tr>
+          <th>Task Number</th>
+          <th>Title</th>
+          <th>Action</th>
+        </tr>
+        <tr>
+          <td>1</td>
+          <td>my first title</td>
+          <td><button>Edit</button><button>Delete</button></td>
+        </tr>
+      </table>
+    </div>
+
+    <br><br><br>
+    <section>
+      <h2>Add Task Form</h2>
+      <div>
+        <form>
+          <label>Task title</label>
+          <input type="text" id="title" />
+
+          <label>
+            Due date
+          </label>
+          <input type="date" />
+
+
+          <label>
+            Description
+          </label>
+          <textarea></textarea>
+          <button>submit</button>
+        </form>
+      </div>
+    </section>
+
+    <script>
+        //var title = useState(title);
+        // var updatedTiel = useState(updateTitle);
+        function addTask(){
+            var titleElement = document.getElementById("title");
+            // title.setValue(updatedTiel);
+
+            alert("Add task clicked");
+
+            if(titleElement.value){
+
+            console.log("Ready to add task now!!!!");
+            console.log("User enter value ", titleElement.value);
+            document.getElementById("title-show").innerText = titleElement.value;
+
+            } else {
+                alert("Please enter title");
+            }
+        }
+
+        
+    </script>
+  </body>
+</html>
