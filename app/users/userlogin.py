@@ -20,7 +20,7 @@ router = APIRouter()
 load_dotenv()
 
 #1
-SECRET_KEY=os.getenv("SECRET_KEY")
+SECRET_KEY="my_super_secret_jwt_key_123456"
 
 #2
 ALGORITHM = "HS256"
@@ -143,9 +143,12 @@ def UserLoginRequest(loginRequest:LoginRequest,
                 algorithm=ALGORITHM
                 )
             return LoginResponse(
+
                 token = token,
                 type = "bearer"
+
             )
+           
         else:
             return "Username or Password is wrong!"
         
