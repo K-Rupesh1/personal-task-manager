@@ -1,57 +1,88 @@
-<!DOCTYPE html>
+<!doctype html>
 <html>
-<head>
-  <title>Personal Task Manager</title>
-  
-</head>
-<body>
-  <header>
-  <h1 style="text-align:left">Personal Task Manager</h1>
-  <a href="" style="color:blue">My Tasks</a>
-  <a href="" style="color:blue">Add Task</a>
-  </header>
+  <head>
+    <title>Personal Task Manager</title>
+
+    <link rel="stylesheet" href="./home.css">
+
+    <style>
+      table {
+        border-collapse: collapse;
+      }
+      th,
+      td {
+        border: 1px solid black;
+      }
+
+      .footer-block {
+        background-color: aquamarine;
+        margin-top: 100px;
+        margin-bottom: 50px;
+
+        padding-top: 20px;
+        padding-bottom: 10px;
+        padding-left: 10px;
+      }
+
+      .my-btn {
+         background-color: aquamarine;
+      }
+
+      #db-design-img {
+       background-color: red;
+       padding: 100px; 
+       margin-top: 100px;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1 style="text-align: left">Personal Task Manager</h1>
+      <a href="" style="color: blue">My Tasks</a> &nbsp; &nbsp;
+      <a href="" style="color: blue">Add Task</a>
+    </header>
 
     <h1>My Tasks</h1>
-    <table border="1">
+    <table>
       <tr>
-      <th>Task Title </th>
-      <th>Due Date</th>
-      <th>Status</th>
-    </tr>
-    <tr>
-      <td>Review HTML Notes</td>
-      <td>28 DEV 2026</td>
-      <td>Done</td>
-    </tr>
-    <tr>  
-      <td>Build The Home Page</td>
-      <td>29 DEC 2026</td>
-      <td>In Progress</td>
-    </tr>
-    <tr>
-      <td>Test The Task Form</td>
-      <td>30 DEC 2026</td>
-      <td>To Do</td>
-    </tr>     
+        <th>Task Title</th>
+        <th>Due Date</th>
+        <th>Status</th>
+      </tr>
+      <tr>
+        <td>Review HTML Notes</td>
+        <td>28 DEV 2026</td>
+        <td>Done</td>
+      </tr>
+      <tr>
+        <td>Build The Home Page</td>
+        <td>29 DEC 2026</td>
+        <td>In Progress</td>
+      </tr>
+      <tr>
+        <td>Test The Task Form</td>
+        <td>30 DEC 2026</td>
+        <td>To Do</td>
+      </tr>
     </table>
-  <div>
-    <h1>Add Task</h1>
-    <label>Task title</label><br>
-    <input type="text" placeholder="enter task title">
+    <div>
+      <h1>Add Task</h1>
+      <label>Task title</label><br />
+      <input type="text" placeholder="enter task title" />
     </div>
-    <br>
+    <br />
 
     <div>
-    <label>Description</label><br>
-    <textarea placeholder="enter title description"></textarea>
+      <label>Description</label><br />
+      <textarea placeholder="enter title description"></textarea>
     </div>
-    <br>
+    <br />
 
     <div>
       <label>Due Date</label>
-      <input type="date">
+      <input type="date" />
     </div>
-    <br>
+    <br />
     <div>
       <label>Status</label>
       <select>
@@ -60,15 +91,100 @@
         <option>Done</option>
       </select>
     </div>
-    <br>
+    <br />
     <div>
       <button>Save Task</button>
     </div>
-    
 
- 
- 
- 
+    <!-- Block level eleents -->
+    <!-- footer section -->
+    <footer class="footer-block">
+      <span>&copy; 2026 Brand Name</span>
+      <nav class="footer-links">
+        <a href="/about">About</a>
+        <a href="/privacy">Privacy</a>
+        <a href="/contact">Contact</a>
+      </nav>
+    </footer>
 
-</body>
+    <!-- Inline elements -->
+    <!-- button section -->
+     <button class="my-btn">Save task I am just testing this more content in the button</button>
+
+    <div>I am block level element</div>
+
+    <div> <!-- parent -->
+        <span>Good Morning! - span</span> <!-- child element -->
+    </div>
+
+    <div>
+        <a href="https://www.google.com" target="_blank">Google Search</a>
+    </div>
+
+    <div style="text-align: center;">
+        <!-- <img id="db-design-img" src="../Db design.png"> -->
+        <input style="margin-top: 100px; width: 300px; text-align: center;" type="text" placeholder="Enter your name please!">
+    </div>
+
+
+    <!-- Block level elements to inline-elements -->
+
+   <div class="bike-container">
+        <div class="bikes">
+            <a class="boke-link" href="https://www.flipkart.com/royal-enfield-hunter-350-booking-ex-showroom-price/p/itm7515dae926dfd?pid=MCYHBHYPGATJ5RAS&lid=LSTMCYHBHYPGATJ5RASO24KJE&hl_lid=&marketplace=FLIPKART&fm=eyJ3dHAiOiJwbXVfdjIiLCJwcnB0IjoiY2xwIiwibWlkIjoiY29udGludXVtL2hwIn0%3D&ctx=eyJkZWxpdmVyZWRCeSI6IiIsImRpc3BsYXlQcmljZSI6IjE2NzcwMyJ9&pageUID=1798255369432" target="_blank">
+            <div class="bike-img">
+                <img src="https://rukminim2.flixcart.com/image/400/530/xif0q/motorcycle/g/p/3/-original-imahdx2ydqgebjmh.jpeg?q=80" alt="Image" class="" style="filter:none;opacity:1;transition:filter 0.5s ease-in-out, opacity 0.5s ease-in-out;margin:auto;display:block;object-fit:contain;aspect-ratio:3/4" aria-busy="false" data-highres-loaded="false" loading="lazy" srcset="https://rukminim2.flixcart.com/image/120/160/xif0q/motorcycle/g/p/3/-original-imahdx2ydqgebjmh.jpeg?q=80 1x, https://rukminim2.flixcart.com/image/240/320/xif0q/motorcycle/g/p/3/-original-imahdx2ydqgebjmh.jpeg?q=60 2x, " fetchpriority="auto">
+            </div>
+            <span class="rating">4.4
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="#0E772D" style="margin-left: 4px; margin-right: 4px; flex-shrink: 0;"><path d="m12.002 2.588 2.222 6.838h7.19l-5.816 4.227 2.222 6.839-5.818-4.227-5.817 4.227 2.222-6.84L2.59 9.427h7.19z" stroke="#0E772D" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+                (472)</span>
+            <div class="title">ROYAL ENFIELD Hunter 350 Booking for Ex-Showroom Price</div>
+            <div class="price">₹1,67,703</div>
+            <div class="offer">₹1,61,953 <span>with NCEMI offer</span></div>
+            </a>
+        </div>
+
+        <div class="bikes">
+            <a class="boke-link" href="https://www.flipkart.com/royal-enfield-hunter-350-booking-ex-showroom-price/p/itm7515dae926dfd?pid=MCYHBHYPGATJ5RAS&lid=LSTMCYHBHYPGATJ5RASO24KJE&hl_lid=&marketplace=FLIPKART&fm=eyJ3dHAiOiJwbXVfdjIiLCJwcnB0IjoiY2xwIiwibWlkIjoiY29udGludXVtL2hwIn0%3D&ctx=eyJkZWxpdmVyZWRCeSI6IiIsImRpc3BsYXlQcmljZSI6IjE2NzcwMyJ9&pageUID=1798255369432" target="_blank">
+            <div class="bike-img">
+                <img src="https://rukminim2.flixcart.com/image/400/530/xif0q/motorcycle/g/p/3/-original-imahdx2ydqgebjmh.jpeg?q=80" alt="Image" class="" style="filter:none;opacity:1;transition:filter 0.5s ease-in-out, opacity 0.5s ease-in-out;margin:auto;display:block;object-fit:contain;aspect-ratio:3/4" aria-busy="false" data-highres-loaded="false" loading="lazy" srcset="https://rukminim2.flixcart.com/image/120/160/xif0q/motorcycle/g/p/3/-original-imahdx2ydqgebjmh.jpeg?q=80 1x, https://rukminim2.flixcart.com/image/240/320/xif0q/motorcycle/g/p/3/-original-imahdx2ydqgebjmh.jpeg?q=60 2x, " fetchpriority="auto">
+            </div>
+            <span class="rating">4.4
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="#0E772D" style="margin-left: 4px; margin-right: 4px; flex-shrink: 0;"><path d="m12.002 2.588 2.222 6.838h7.19l-5.816 4.227 2.222 6.839-5.818-4.227-5.817 4.227 2.222-6.84L2.59 9.427h7.19z" stroke="#0E772D" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+                (472)</span>
+            <div class="title">ROYAL ENFIELD Hunter 350 Booking for Ex-Showroom Price</div>
+            <div class="price">₹1,67,703</div>
+            <div class="offer">₹1,61,953 <span>with NCEMI offer</span></div>
+            </a>
+        </div>
+
+        <div class="bikes">
+            <a class="boke-link" href="https://www.flipkart.com/royal-enfield-hunter-350-booking-ex-showroom-price/p/itm7515dae926dfd?pid=MCYHBHYPGATJ5RAS&lid=LSTMCYHBHYPGATJ5RASO24KJE&hl_lid=&marketplace=FLIPKART&fm=eyJ3dHAiOiJwbXVfdjIiLCJwcnB0IjoiY2xwIiwibWlkIjoiY29udGludXVtL2hwIn0%3D&ctx=eyJkZWxpdmVyZWRCeSI6IiIsImRpc3BsYXlQcmljZSI6IjE2NzcwMyJ9&pageUID=1798255369432" target="_blank">
+            <div class="bike-img">
+                <img src="https://rukminim2.flixcart.com/image/400/530/xif0q/motorcycle/g/p/3/-original-imahdx2ydqgebjmh.jpeg?q=80" alt="Image" class="" style="filter:none;opacity:1;transition:filter 0.5s ease-in-out, opacity 0.5s ease-in-out;margin:auto;display:block;object-fit:contain;aspect-ratio:3/4" aria-busy="false" data-highres-loaded="false" loading="lazy" srcset="https://rukminim2.flixcart.com/image/120/160/xif0q/motorcycle/g/p/3/-original-imahdx2ydqgebjmh.jpeg?q=80 1x, https://rukminim2.flixcart.com/image/240/320/xif0q/motorcycle/g/p/3/-original-imahdx2ydqgebjmh.jpeg?q=60 2x, " fetchpriority="auto">
+            </div>
+            <span class="rating">4.4
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="#0E772D" style="margin-left: 4px; margin-right: 4px; flex-shrink: 0;"><path d="m12.002 2.588 2.222 6.838h7.19l-5.816 4.227 2.222 6.839-5.818-4.227-5.817 4.227 2.222-6.84L2.59 9.427h7.19z" stroke="#0E772D" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+                (472)</span>
+            <div class="title">ROYAL ENFIELD Hunter 350 Booking for Ex-Showroom Price</div>
+            <div class="price">₹1,67,703</div>
+            <div class="offer">₹1,61,953 <span>with NCEMI offer</span></div>
+            </a>
+        </div>
+
+        <div class="bikes">
+            <a class="boke-link" href="https://www.flipkart.com/royal-enfield-hunter-350-booking-ex-showroom-price/p/itm7515dae926dfd?pid=MCYHBHYPGATJ5RAS&lid=LSTMCYHBHYPGATJ5RASO24KJE&hl_lid=&marketplace=FLIPKART&fm=eyJ3dHAiOiJwbXVfdjIiLCJwcnB0IjoiY2xwIiwibWlkIjoiY29udGludXVtL2hwIn0%3D&ctx=eyJkZWxpdmVyZWRCeSI6IiIsImRpc3BsYXlQcmljZSI6IjE2NzcwMyJ9&pageUID=1798255369432" target="_blank">
+            <div class="bike-img">
+                <img src="https://rukminim2.flixcart.com/image/400/530/xif0q/motorcycle/g/p/3/-original-imahdx2ydqgebjmh.jpeg?q=80" alt="Image" class="" style="filter:none;opacity:1;transition:filter 0.5s ease-in-out, opacity 0.5s ease-in-out;margin:auto;display:block;object-fit:contain;aspect-ratio:3/4" aria-busy="false" data-highres-loaded="false" loading="lazy" srcset="https://rukminim2.flixcart.com/image/120/160/xif0q/motorcycle/g/p/3/-original-imahdx2ydqgebjmh.jpeg?q=80 1x, https://rukminim2.flixcart.com/image/240/320/xif0q/motorcycle/g/p/3/-original-imahdx2ydqgebjmh.jpeg?q=60 2x, " fetchpriority="auto">
+            </div>
+            <span class="rating">4.4
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="#0E772D" style="margin-left: 4px; margin-right: 4px; flex-shrink: 0;"><path d="m12.002 2.588 2.222 6.838h7.19l-5.816 4.227 2.222 6.839-5.818-4.227-5.817 4.227 2.222-6.84L2.59 9.427h7.19z" stroke="#0E772D" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+                (472)</span>
+            <div class="title">ROYAL ENFIELD Hunter 350 Booking for Ex-Showroom Price</div>
+            <div class="price">₹1,67,703</div>
+            <div class="offer">₹1,61,953 <span>with NCEMI offer</span></div>
+            </a>
+        </div>
+   </div>
+  </body>
 </html>

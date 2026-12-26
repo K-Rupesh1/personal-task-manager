@@ -1,0 +1,50 @@
+.bike-container {
+  display: flex;
+  margin-top: 50px;
+  margin-bottom: 50px;
+}
+
+.bikes {
+    flex: 3;
+    text-align: center;
+    background-color: #f7f7f7;
+    margin: 11px;
+    border-radius: 15px;
+    padding: 10px;
+}
+
+
+.bike-img {
+    /* background-color: #e0e0e0; */
+    margin-right: 10px;
+}
+
+.boke-img img {
+    width: 240px !important;
+    height: 194px;
+}
+
+.boke-link {
+    text-decoration: none;
+    color: black;
+}
+
+.title {
+    color: gray;
+    font-size: 18px;
+}
+
+.price {
+    font-weight: bold;
+}
+
+.offer {
+    color: blue;
+}
+
+.rating {
+        position: relative;
+    top: -25px;
+    left: -100px;
+
+}
