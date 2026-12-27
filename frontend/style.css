@@ -1,0 +1,66 @@
+#head{
+    background-color: rgb(121, 166, 166);
+    padding-top: 20px;
+    padding-left: 30px;
+    height:50px;
+    font-weight:bold;
+    font-size: xx-large;
+}
+#task-flow{
+    margin:20px;
+    font-weight:bold ;
+}
+
+
+
+
+.right-side{
+background-color: rgba(15, 66, 38, 0.321);
+width:350px;
+height:400px;
+margin:20px;
+border-radius: 20px;
+}
+.text{
+    text-align: left;
+    padding-top: 50px;
+    padding-left: 30px; 
+    color: rgb(12, 5, 42);
+}
+
+.text-1{
+    text-align: left;
+    margin-left: 30px;
+    font-weight: bold;
+    font-size: xx-large
+}
+.text-2{
+    text-align: left;
+    padding-top: 20px;
+    padding-left: 30px; 
+    color: rgb(12, 5, 42);
+}
+
+.progress{
+    margin-left: 60px;
+    
+}
+.progress-1{
+    margin-left: 24px;
+}
+
+.container{
+    display: flex;
+    min-height: 1vh;
+}
+ .login-form {
+  
+    align-items: center;
+}
+.my-btn{
+    text-align: center;
+    width: 180px;
+    border-radius: 10px;
+    background-color: blue;
+    color: white;
+}
