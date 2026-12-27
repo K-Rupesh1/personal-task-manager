@@ -1,66 +1,118 @@
-#head{
-    background-color: rgb(121, 166, 166);
-    padding-top: 20px;
-    padding-left: 30px;
-    height:50px;
-    font-weight:bold;
-    font-size: xx-large;
-}
-#task-flow{
-    margin:20px;
-    font-weight:bold ;
+body {
+  margin: 0;
+  font-family: "Inter", sans-serif;
 }
 
-
-
-
-.right-side{
-background-color: rgba(15, 66, 38, 0.321);
-width:350px;
-height:400px;
-margin:20px;
-border-radius: 20px;
-}
-.text{
-    text-align: left;
-    padding-top: 50px;
-    padding-left: 30px; 
-    color: rgb(12, 5, 42);
+button,
+input,
+select,
+textarea {
+  font: inherit;
 }
 
-.text-1{
-    text-align: left;
-    margin-left: 30px;
-    font-weight: bold;
-    font-size: xx-large
+#heading {
+  background-color: #152e31;
+  padding-top: 20px;
+  padding-left: 30px;
+  height: 50px;
+  font-weight: bold;
+  font-size: xx-large;
+  color: white;
 }
-.text-2{
-    text-align: left;
-    padding-top: 20px;
-    padding-left: 30px; 
-    color: rgb(12, 5, 42);
-}
-
-.progress{
-    margin-left: 60px;
-    
-}
-.progress-1{
-    margin-left: 24px;
+#task-flow {
+  margin: 20px;
+  font-weight: bold;
 }
 
-.container{
-    display: flex;
-    min-height: 1vh;
+.task-flow-icon {
+  width: 0.8em;
+  height: 0.8em;
+  vertical-align: middle;
+  background-color: #ddf293;
+  padding: 5px;
 }
- .login-form {
-  
-    align-items: center;
+
+.left-side {
+  background-color: #12574e;
+  height: 400px;
+  margin-right: 150px;
+  border-radius: 20px;
+  color: white;
+  padding: 50px;
 }
-.my-btn{
-    text-align: center;
-    width: 180px;
-    border-radius: 10px;
-    background-color: blue;
+
+.my-input-box {
+    width: 500px;
+    height: 35px;
+    border-radius: 7px;
+    border: 1px solid #aabbb2;
+}
+
+.my-label {
+    color: #152e31;
+    font-size: 18px;
+}
+
+.right-side {
+
+}
+
+.text-yellow {
+  text-align: left;
+  color: #ddf293;
+}
+
+.text-1 {
+  text-align: left;
+  font-weight: bold;
+  font-size: 60px;
+}
+.text-2 {
+  text-align: left;
+  padding-top: 20px;
+  padding-left: 30px;
+}
+
+.progress {
+  margin-left: 60px;
+}
+.progress-1 {
+  margin-left: 24px;
+}
+
+.container {
+  margin: 60px;
+}
+
+.my-btn {
+  text-align: center;
+    width: 510px;
+    border-radius: 7px;
+    background-color: rgb(18 87 78);
     color: white;
+    padding: 10px;
+    border: none;
+}
+
+.my-link {
+    color: rgb(18 87 78);
+    text-decoration: none;
+    font-size: 16px;
+}
+
+.my-link-container {
+    margin-top: 20px;
+}
+
+/* Felx box */
+.parent-div {
+  display: flex;
+}
+
+.child-div-1 {
+  flex: 6;
+}
+
+.child-div-2 {
+  flex: 6;
 }

@@ -73,70 +73,101 @@
 </body>
 </html> -->
 
-
-<!DOCTYPE HTML>
+<!doctype html>
 <html>
+  <head>
+    <title>Personal Task Manager</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <main>
+    <body style="background-color: #f5f6f1">
+      <header id="heading">Sign in</header>
+      <div class="container">
+        <i class="fa-solid fa-user"></i>
+        <h1 id="task-flow">
+          <svg
+            class="task-flow-icon"
+            xmlns="http://www.w3.org/2000/svg"
+            fill="none"
+            viewBox="0 0 48 48"
+            id="Check--Streamline-Sharp-Remix"
+            height="48"
+            width="48"
+          >
+            <desc>Check Streamline Icon: https://streamlinehq.com</desc>
+            <g
+              id="check--check-form-validation-checkmark-success-add-addition-tick"
+            >
+              <path
+                id="Union"
+                fill="#000000"
+                fill-rule="evenodd"
+                d="M47.52 7.2018 20.1334 41.6908l-1.7244 2.1716 -1.9536 -1.9682L0.48 25.7994l3.4972 -3.4712 14.022 14.1266L43.661 4.1376 47.52 7.2018Z"
+                clip-rule="evenodd"
+                stroke-width="2"
+              ></path>
+            </g>
+          </svg>
+          TaskFlow
+        </h1>
+        <br />
 
-<head>
-  <title>Personal Task Manager</title>
-  <link rel="stylesheet" href="style.css">
+        <!-- Parent Div -->
+        <div class="parent-div">
+          <!-- Div 1 -->
+          <aside class="child-div-1 left-side">
+            <div class="text-yellow">Personal Task Manager</div>
+            <br />
+            <br />
+            <div class="text-1">Your Workspace,<br/> at a glance.</div>
+            <br />
+            <br />
+            <div class="text-2">
+              <label>To do</label>
+              <progress value="50" max="100" class="progress"></progress>
+            </div>
+            <div class="text-2">
+              <label>In progress</label>
+              <progress value="70" max="100" class="progress-1"></progress>
+            </div>
+            <div class="text-2">
+              <label>Done</label>
+              <progress value="90" max="100" class="progress"></progress>
+            </div>
+          </aside>
 
-</head>
-<br>
-<main>
+          <!-- Div 2 -->
+          <!--login form-->
+          <div class="child-div-2 right-side">
+            <h1>Sign in</h1>
+            <br />
+            <div>
+              <label class="my-label">Username</label><br />
+              <input class="my-input-box" type="email" required />
+            </div>
+            <br />
+            <div>
+              <label class="my-label">Password</label><br />
+              <input type="password" required class="my-input-box" />
+            </div>
+            <br />
 
-  <body style="background-color: rgba(141, 146, 145, 0.374);">
-    <header id="head">Sign in</header>
-    <div id="task-flow">TaskFlow</div>
-    <br>
-    <div class="container">
-      <aside class="right-side">
-        <div class="text">Personal Task Manager</div>
-        <br>
-        <div class="text-1">Your Workspace,at a glance.</div>
-        <br>
-        <div class="text-2">
-          <label>To do</label>
-          <progress value="50" max="100" class="progress"></progress>
+            <div>
+              <button class="my-btn">Sign in</button>
+            </div>
+
+            <div class="my-link-container">
+              <a class="my-link" href="#">New to TaskFlow? Create account </a>
+            </div>
+          </div>
         </div>
-        <div class="text-2">
-          <label>In progress</label>
-          <progress value="70" max="100" class="progress-1"></progress>
-        </div>
-        <div class="text-2">
-          <label>Done</label>
-          <progress value="90" max="100" class="progress"></progress>
-        </div>
-
-
-
-
-      </aside>
-    </div>
-            <!--login form-->
-        <div class="login-form">
-          <h1>Sign in</h1>
-          <br>
-          <div>
-            <label>Username</label><br>
-            <input type="email" required style="   border-radius: 10px;">
-          </div>
-          <br>
-          <div>
-            <label>Password</label><br>
-            <input type="password" required style="   border-radius: 10px;">
-          </div>
-          <br>
-
-          <div>
-            <button class="my-btn">Sign in</button>
-          </div>
-          </div>
-
-
-
-
-  </body>
-</main>
-
+      </div>
+    </body>
+  </main>
 </html>
