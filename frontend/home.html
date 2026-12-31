@@ -1,57 +1,88 @@
 <!-- <!DOCTYPE html>
 <html>
-<head>
-  <title>Personal Task Manager</title>
-  
-</head>
-<body>
-  <header>
-  <h1 style="text-align:left">Personal Task Manager</h1>
-  <a href="" style="color:blue">My Tasks</a>
-  <a href="" style="color:blue">Add Task</a>
-  </header>
+  <head>
+    <title>Personal Task Manager</title>
+
+    <link rel="stylesheet" href="./home.css">
+
+    <style>
+      table {
+        border-collapse: collapse;
+      }
+      th,
+      td {
+        border: 1px solid black;
+      }
+
+      .footer-block {
+        background-color: aquamarine;
+        margin-top: 100px;
+        margin-bottom: 50px;
+
+        padding-top: 20px;
+        padding-bottom: 10px;
+        padding-left: 10px;
+      }
+
+      .my-btn {
+         background-color: aquamarine;
+      }
+
+      #db-design-img {
+       background-color: red;
+       padding: 100px; 
+       margin-top: 100px;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1 style="text-align: left">Personal Task Manager</h1>
+      <a href="" style="color: blue">My Tasks</a> &nbsp; &nbsp;
+      <a href="" style="color: blue">Add Task</a>
+    </header>
 
     <h1>My Tasks</h1>
-    <table border="1">
+    <table>
       <tr>
-      <th>Task Title </th>
-      <th>Due Date</th>
-      <th>Status</th>
-    </tr>
-    <tr>
-      <td>Review HTML Notes</td>
-      <td>28 DEV 2026</td>
-      <td>Done</td>
-    </tr>
-    <tr>  
-      <td>Build The Home Page</td>
-      <td>29 DEC 2026</td>
-      <td>In Progress</td>
-    </tr>
-    <tr>
-      <td>Test The Task Form</td>
-      <td>30 DEC 2026</td>
-      <td>To Do</td>
-    </tr>     
+        <th>Task Title</th>
+        <th>Due Date</th>
+        <th>Status</th>
+      </tr>
+      <tr>
+        <td>Review HTML Notes</td>
+        <td>28 DEV 2026</td>
+        <td>Done</td>
+      </tr>
+      <tr>
+        <td>Build The Home Page</td>
+        <td>29 DEC 2026</td>
+        <td>In Progress</td>
+      </tr>
+      <tr>
+        <td>Test The Task Form</td>
+        <td>30 DEC 2026</td>
+        <td>To Do</td>
+      </tr>
     </table>
-  <div>
-    <h1>Add Task</h1>
-    <label>Task title</label><br>
-    <input type="text" placeholder="enter task title">
+    <div>
+      <h1>Add Task</h1>
+      <label>Task title</label><br />
+      <input type="text" placeholder="enter task title" />
     </div>
-    <br>
+    <br />
 
     <div>
-    <label>Description</label><br>
-    <textarea placeholder="enter title description"></textarea>
+      <label>Description</label><br />
+      <textarea placeholder="enter title description"></textarea>
     </div>
-    <br>
+    <br />
 
     <div>
       <label>Due Date</label>
-      <input type="date">
+      <input type="date" />
     </div>
-    <br>
+    <br />
     <div>
       <label>Status</label>
       <select>
@@ -60,7 +91,7 @@
         <option>Done</option>
       </select>
     </div>
-    <br>
+    <br />
     <div>
       <button>Save Task</button>
     </div>
