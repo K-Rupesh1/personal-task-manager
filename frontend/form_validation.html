@@ -1,0 +1,152 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>New Task</title>
+    <link rel="stylesheet" href="./home.css">
+</head>
+
+<body>
+    <header class="top-header">
+        <div>Form validation</div>
+    </header>
+
+    <div class="main-container">
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+
+            <div class="logo">
+                <span class="logo-icon">✓</span>
+                <span>TaskFlow</span>
+            </div>
+
+            <p class="workspace-label">WORKSPACE</p>
+
+            <nav class="menu">
+                <a href="#">▣ &nbsp; Overview</a>
+                <a href="#" class="active">☰ &nbsp; My tasks</a>
+            </nav>
+
+            <div class="profile">
+                <div class="profile-icon">KR</div>
+                <div>
+                    <strong>Kurakula Rupesh</strong>
+                    <a href="#">Sign out</a>
+                </div>
+            </div>
+
+        </aside>
+
+        <!-- Main Content -->
+        <main class="content">
+
+            <!-- Navigation Bar -->
+            <div class="breadcrumb">
+                <div>
+                    <strong>Personal workspace</strong>
+                    <span>/ New task</span>
+                </div>
+
+                <div class="date">
+                    Monday, 28 December 2026
+                </div>
+            </div>
+
+            <!-- Form Section -->
+            <section class="form-section">
+
+                <h1>New task</h1>
+
+                <form class="task-form">
+
+                    <!-- Task Title -->
+                    <div class="form-group">
+                        <label for="title">Task title</label>
+
+                        <input
+                            type="text"
+                            id="title"
+                            name="title"
+                            placeholder="Enter task title"
+                            value="Re"
+                            minlength="3"
+                            required
+                        >
+
+                        <small class="error-message">
+                            Enter at least 3 characters.
+                        </small>
+                    </div>
+
+                    <!-- Description -->
+                    <div class="form-group">
+                        <label for="description">Description</label>
+
+                        <textarea
+                            id="description"
+                            name="description"
+                            minlength="7"
+                            required
+                        ></textarea>
+
+                        <small class="error-message">
+                            Enter at least 7 characters.
+                        </small>
+                    </div>
+
+                    <!-- Due Date and Status -->
+                    <div class="form-row">
+
+                        <div class="form-group">
+                            <label for="due-date">
+                                Due date and time
+                            </label>
+
+                            <input
+                                type="datetime-local"
+                                id="due-date"
+                                name="due_date"
+                                required
+                            >
+                        </div>
+
+                        <div class="form-group">
+                            <label for="status">Status</label>
+
+                            <select id="status" name="status">
+                                <option value="todo">To do</option>
+                                <option value="pending">Pending</option>
+                                <option value="inprogress">In progress</option>
+                                <option value="done">Done</option>
+                                <option value="cancelled">Cancelled</option>
+                            </select>
+                        </div>
+
+                    </div>
+
+                    <!-- Form Buttons -->
+                    <div class="form-footer">
+
+                        <button type="reset" class="cancel-btn">
+                            Cancel
+                        </button>
+
+                        <button type="submit" class="create-btn">
+                            Create task
+                        </button>
+
+                    </div>
+
+                </form>
+
+            </section>
+
+        </main>
+
+    </div>
+
+</body>
+</html>
